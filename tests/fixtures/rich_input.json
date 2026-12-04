@@ -1,0 +1,193 @@
+{
+ "events": [
+  {
+   "id": "69a0db2b-c744-4bdd-86b0-85b434b65b36",
+   "section": "V týdnu",
+   "style": "ticket",
+   "hand": true,
+   "ticket_color": "#336699",
+   "title": "Pondělní vysokoškolský klub",
+   "date": "16.3.",
+   "weekday": "Pondělí",
+   "iso_date": "2026-03-16",
+   "time": "19:00",
+   "place": "Družínský sál",
+   "description": "",
+   "links": [
+    {
+     "url": "www.vkhpraha.cz/povyk",
+     "label": "www.vkhpraha.cz/povyk",
+     "hand": false
+    }
+   ],
+   "title_url": ""
+  },
+  {
+   "id": "cef89055-dde8-4f13-a70d-c644c3994bd5",
+   "section": "V týdnu",
+   "style": "regular",
+   "hand": false,
+   "ticket_color": "#a76a65",
+   "title": "Útes",
+   "date": "17.3.",
+   "weekday": "Úterý",
+   "iso_date": "2026-03-17",
+   "time": "18:15",
+   "place": "Průjezd Ječná 2",
+   "description": "Přijď kdykoliv.",
+   "links": [],
+   "title_url": ""
+  },
+  {
+   "id": "a1872e7e-2c24-4575-9956-ea897e16eff1",
+   "section": "V týdnu",
+   "style": "regular",
+   "hand": false,
+   "ticket_color": "#a76a65",
+   "title": "Ranní modlitba s Písmem",
+   "date": "18.3.",
+   "weekday": "Středa",
+   "iso_date": "2026-03-18",
+   "time": "7:00",
+   "place": "Ječná 2",
+   "description": "Pravidelná modlitba nad Písmem pokračující společnou snídaní.",
+   "links": [],
+   "title_url": ""
+  },
+  {
+   "id": "0096dd97-71ad-4551-ba38-081e7e732af8",
+   "section": "V týdnu",
+   "style": "regular",
+   "hand": false,
+   "ticket_color": "#a76a65",
+   "title": "Křížová cesta na Petříně",
+   "date": "20.3.",
+   "weekday": "Pátek",
+   "iso_date": "2026-03-20",
+   "time": "6:20",
+   "place": "Pohořelec",
+   "description": "Tradiční křížovou cestu v postní době. Sraz každý pátek v 6.20 na zastávce Pohořelec.",
+   "links": [],
+   "title_url": ""
+  },
+  {
+   "id": "9d3fd007-4f52-44b9-9bb6-62cdcdc0e992",
+   "section": "V týdnu",
+   "style": "regular",
+   "hand": false,
+   "ticket_color": "#a76a65",
+   "title": "Chodíme s jezuity",
+   "date": "21.3.",
+   "weekday": "Sobota",
+   "iso_date": "2026-03-21",
+   "time": "",
+   "place": "",
+   "description": "",
+   "links": [],
+   "title_url": ""
+  },
+  {
+   "id": "x1",
+   "section": "V týdnu",
+   "style": "regular",
+   "hand": true,
+   "ticket_color": "#a76a65",
+   "title": "Herní večer",
+   "date": "19.3.",
+   "weekday": "Čtvrtek",
+   "iso_date": "2026-03-19",
+   "time": "18:00",
+   "place": "Podkroví",
+   "description": "Deskovky <a href=\"https://x.cz\">zde</a>",
+   "links": [
+    {
+     "url": "https://a.cz",
+     "label": "A",
+     "hand": false
+    }
+   ],
+   "title_url": "https://t.cz"
+  },
+  {
+   "id": "x2",
+   "section": "Dále",
+   "style": "regular",
+   "hand": false,
+   "ticket_color": "#a76a65",
+   "title": "Ples",
+   "date": "4.4.",
+   "weekday": "",
+   "iso_date": "",
+   "time": "20:00",
+   "place": "Žofín",
+   "description": "Velký ples",
+   "links": [
+    {
+     "url": "https://p.cz",
+     "label": "Lístky",
+     "hand": false
+    }
+   ],
+   "title_url": ""
+  },
+  {
+   "id": "x3",
+   "section": "Od jinud",
+   "style": "regular",
+   "hand": true,
+   "ticket_color": "#a76a65",
+   "title": "Koncert",
+   "date": "10.4.",
+   "weekday": "",
+   "iso_date": "",
+   "time": "",
+   "place": "",
+   "description": "",
+   "links": [],
+   "title_url": ""
+  }
+ ],
+ "config": {
+  "week_monday": "2026-03-16",
+  "date_range": "16.–22. března 2026",
+  "highlight_enabled": true,
+  "highlight_title": "Důležité",
+  "highlight_body": "Text boxu",
+  "highlight_color": "#123456",
+  "mse_enabled": true,
+  "mse_note": "Káže P. X",
+  "mse_subevents": [
+   {
+    "label": "Svátost smíření / duchovní rozhovor",
+    "time": "17:30–18:45",
+    "detail": "P. Petr Hruška SJ – místnost 71 | S. Simeona CJ – místnost u vrátnice"
+   },
+   {
+    "label": "Růženec",
+    "time": "18:15",
+    "detail": "Sraz v průjezdu Ječná 2 – místnost 27"
+   },
+   {
+    "label": "PoStřeH",
+    "time": "20:10",
+    "detail": "Examen"
+   }
+  ],
+  "mse_infoboxes": [
+   {
+    "title": "Bar",
+    "body": "Hledáme barmany do týmu. Přidej se k nám!"
+   },
+   {
+    "title": "Ministrování",
+    "body": "Přijď 12 minut přede mší do sakristie. Kdokoli se může přidat."
+   },
+   {
+    "title": "#rytmig",
+    "body": "Sraz v 17:00 v průjezdu Ječná 2, zvonek Rytmig."
+   }
+  ],
+  "highlight_link": "https://h.cz",
+  "highlight_link_label": "Více"
+ }
+}

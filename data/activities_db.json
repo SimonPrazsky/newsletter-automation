@@ -1,0 +1,477 @@
+{
+  "aktivity": [
+    {
+      "nazev": "Pondělní vysokoškolský klub",
+      "title": "Pondělní vysokoškolský klub",
+      "keywords": [
+        "povyk",
+        "pondělní vysokoškolský",
+        "vysokoškolský klub"
+      ],
+      "aliasy": [],
+      "weekday": 0,
+      "time": "19:00",
+      "place": "Družínský sál",
+      "description": "",
+      "links": [
+        {
+          "url": "www.vkhpraha.cz/povyk",
+          "label": "www.vkhpraha.cz/povyk",
+          "hand": false
+        }
+      ],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [
+        "Jan"
+      ],
+      "priority_score": 30,
+      "prostory": [
+        "druzinsky_sal",
+        "sal_vkh",
+        "chodba"
+      ],
+      "aktivni": true,
+      "id": "povyk"
+    },
+    {
+      "nazev": "Služba chudým",
+      "title": "Pomáháme lidem bez domova",
+      "keywords": [
+        "bez domova",
+        "služba chudým",
+        "bezdomov"
+      ],
+      "aliasy": [],
+      "weekday": 1,
+      "time": "17:45",
+      "place": "Místnost 27",
+      "description": "Přijďte pomáhat s přípravou a rozdáváním jídla a pití pro bezdomovce. ",
+      "links": [
+        {
+          "url": "https://bit.ly/SluzbaChudym",
+          "label": "Přihlaš se zapsáním do tabulky",
+          "hand": false
+        }
+      ],
+      "title_url": "",
+      "hand": false,
+      "auto_add": true,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 60,
+      "prostory": [
+        "chodba",
+        "podkrovi",
+        "kancelar"
+      ],
+      "aktivni": true,
+      "id": "sluzba_chudym"
+    },
+    {
+      "nazev": "Tančírna",
+      "title": "Tančírna v Družinské",
+      "keywords": [
+        "tančírn",
+        "tanec",
+        "tančení"
+      ],
+      "aliasy": [],
+      "weekday": 1,
+      "time": "18:30",
+      "place": "Družinský sál",
+      "description": "Budeme rádi, když dáš vědět:",
+      "links": [
+        {
+          "url": "https://forms.gle/GKS4a7MmbXWxMqDD8",
+          "label": "Přihlásit se",
+          "hand": false
+        }
+      ],
+      "title_url": "",
+      "hand": false,
+      "auto_add": true,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 60,
+      "prostory": [
+        "druzinsky_sal",
+        "chodba"
+      ],
+      "aktivni": true,
+      "id": "tancirna"
+    },
+    {
+      "nazev": "Útes",
+      "title": "Útes",
+      "keywords": [
+        "útes"
+      ],
+      "aliasy": [],
+      "weekday": 1,
+      "time": "18:15",
+      "place": "Průjezd Ječná 2",
+      "description": "Přijď kdykoliv.",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": true,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 50,
+      "prostory": [
+        "podkrovi",
+        "chodba"
+      ],
+      "aktivni": true,
+      "id": "utes"
+    },
+    {
+      "nazev": "Chill out",
+      "title": "Chill out",
+      "keywords": [
+        "chill"
+      ],
+      "aliasy": [],
+      "weekday": 2,
+      "time": "16:30",
+      "place": "Podkroví VKH",
+      "description": "Máš před studentskou čas? Přijď chillovat do podkroví VKH. Jsi vítán kdykoliv od 16:30.",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": true,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": false
+      },
+      "org": [],
+      "priority_score": 0,
+      "prostory": [
+        "podkrovi"
+      ],
+      "aktivni": true,
+      "id": "chill_out"
+    },
+    {
+      "nazev": "PoStřeH",
+      "title": "PoStřeH",
+      "keywords": [
+        "postřeh"
+      ],
+      "aliasy": [],
+      "weekday": 2,
+      "time": "20:10",
+      "place": "",
+      "description": "Examen",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": false,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 60,
+      "prostory": [
+        "chodba",
+        "podkrovi"
+      ],
+      "aktivni": true,
+      "id": "postreh"
+    },
+    {
+      "nazev": "Ranní modlitba",
+      "title": "Ranní modlitba s Písmem",
+      "keywords": [
+        "ranní modlitba",
+        "modlitba s písmem"
+      ],
+      "aliasy": [],
+      "weekday": 2,
+      "time": "7:00",
+      "place": "Ječná 2",
+      "description": "Pravidelná modlitba nad Písmem pokračující společnou snídaní.",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": true,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 20,
+      "prostory": [
+        "podkrovi"
+      ],
+      "aktivni": true,
+      "id": "ranni_modlitba"
+    },
+    {
+      "nazev": "Studentská mše",
+      "title": "Studentská mše",
+      "keywords": [
+        "studentská mše",
+        "mše svatá"
+      ],
+      "aliasy": [],
+      "weekday": 2,
+      "time": "19:00",
+      "place": "Kostel sv. Ignáce",
+      "description": "",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": false,
+        "ohlasky": false,
+        "uklid": false
+      },
+      "org": [],
+      "priority_score": 0,
+      "prostory": [],
+      "aktivni": true,
+      "id": "mse"
+    },
+    {
+      "nazev": "Deskovky",
+      "title": "Herní večer",
+      "keywords": [
+        "herní večer",
+        "deskov",
+        "deskové hry"
+      ],
+      "aliasy": [],
+      "weekday": 3,
+      "time": "18:00",
+      "place": "Podkroví VKH",
+      "description": "Deskovky v podkroví (můžeš dorazit i později).",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": true,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 40,
+      "prostory": [
+        "podkrovi",
+        "chodba"
+      ],
+      "aktivni": true,
+      "id": "deskovky"
+    },
+    {
+      "nazev": "Křížová cesta na Petříně",
+      "title": "Křížová cesta na Petříně",
+      "keywords": [
+        "křížová cesta"
+      ],
+      "aliasy": [],
+      "weekday": 4,
+      "time": "6:20",
+      "place": "Pohořelec",
+      "description": "Tradiční křížovou cestu v postní době. Sraz každý pátek v 6.20 na zastávce Pohořelec.",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": false
+      },
+      "org": [],
+      "priority_score": 0,
+      "prostory": [],
+      "aktivni": true,
+      "id": "krizova_cesta"
+    },
+    {
+      "nazev": "Rorátní mše",
+      "title": "Rorátní mše",
+      "keywords": [
+        "rorát"
+      ],
+      "aliasy": [],
+      "weekday": 4,
+      "time": "6:15",
+      "place": "Kostel sv. Ignáce, Ječná 2",
+      "description": "Adventní rorátní mše svatá. Svíčky zajištěny, přijď o minutu dříve.",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": false
+      },
+      "org": [],
+      "priority_score": 0,
+      "prostory": [],
+      "aktivni": true,
+      "id": "roraty"
+    },
+    {
+      "nazev": "Chodíme s jezuity",
+      "title": "Chodíme s jezuity",
+      "keywords": [
+        "s jezuity"
+      ],
+      "aliasy": [],
+      "weekday": 5,
+      "time": "",
+      "place": "",
+      "description": "",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": false
+      },
+      "org": [],
+      "priority_score": 0,
+      "prostory": [],
+      "aktivni": true,
+      "id": "jezuite"
+    },
+    {
+      "nazev": "Bar",
+      "title": "Bar",
+      "keywords": [
+        "bar"
+      ],
+      "aliasy": [],
+      "weekday": null,
+      "time": "",
+      "place": "",
+      "description": "",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [
+        "Rene"
+      ],
+      "priority_score": 100,
+      "prostory": [
+        "chodba",
+        "druzinsky_sal",
+        "sal_vkh",
+        "bar"
+      ],
+      "aktivni": true,
+      "id": "bar"
+    },
+    {
+      "nazev": "Magisy",
+      "title": "Magisy",
+      "keywords": [
+        "magis"
+      ],
+      "aliasy": [],
+      "weekday": null,
+      "time": "",
+      "place": "",
+      "description": "",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": true,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 30,
+      "prostory": [
+        "podkrovi",
+        "chodba"
+      ],
+      "aktivni": true,
+      "id": "magisy"
+    },
+    {
+      "nazev": "Rytmig",
+      "title": "Rytmig",
+      "keywords": [
+        "rytmig"
+      ],
+      "aliasy": [],
+      "weekday": null,
+      "time": "",
+      "place": "",
+      "description": "",
+      "links": [],
+      "title_url": "",
+      "hand": false,
+      "auto_add": false,
+      "flags": {
+        "newsletter": false,
+        "ohlasky": true,
+        "uklid": true
+      },
+      "org": [],
+      "priority_score": 20,
+      "prostory": [
+        "chodba"
+      ],
+      "aktivni": true,
+      "id": "rytmig"
+    }
+  ],
+  "drobne_ukoly_stalci": [
+    {
+      "ukol": "Zalévání kytek + skládání dek",
+      "lidi": "Eliška & Filip",
+      "frekvence": "1× týdně"
+    },
+    {
+      "ukol": "Doplňování toaletního papíru + pytlů do košů",
+      "lidi": "Klára & Tomáš",
+      "frekvence": "průběžně"
+    },
+    {
+      "ukol": "Kontrola saponátů, hadrů a nákup pomůcek",
+      "lidi": "Ondra & Marie",
+      "frekvence": "1× za 14 dní"
+    }
+  ]
+}

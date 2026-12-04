@@ -1,0 +1,88 @@
+[
+  {
+    "id": "69a0db2b-c744-4bdd-86b0-85b434b65b36",
+    "section": "V týdnu",
+    "style": "regular",
+    "hand": false,
+    "ticket_color": "#a76a65",
+    "title": "Pondělní vysokoškolský klub",
+    "date": "16.3.",
+    "weekday": "Pondělí",
+    "iso_date": "2026-03-16",
+    "time": "19:00",
+    "place": "Družínský sál",
+    "description": "",
+    "links": [
+      {
+        "url": "www.vkhpraha.cz/povyk",
+        "label": "www.vkhpraha.cz/povyk",
+        "hand": false
+      }
+    ],
+    "title_url": ""
+  },
+  {
+    "id": "cef89055-dde8-4f13-a70d-c644c3994bd5",
+    "section": "V týdnu",
+    "style": "regular",
+    "hand": false,
+    "ticket_color": "#a76a65",
+    "title": "Útes",
+    "date": "17.3.",
+    "weekday": "Úterý",
+    "iso_date": "2026-03-17",
+    "time": "18:15",
+    "place": "Průjezd Ječná 2",
+    "description": "Přijď kdykoliv.",
+    "links": [],
+    "title_url": ""
+  },
+  {
+    "id": "a1872e7e-2c24-4575-9956-ea897e16eff1",
+    "section": "V týdnu",
+    "style": "regular",
+    "hand": false,
+    "ticket_color": "#a76a65",
+    "title": "Ranní modlitba s Písmem",
+    "date": "18.3.",
+    "weekday": "Středa",
+    "iso_date": "2026-03-18",
+    "time": "7:00",
+    "place": "Ječná 2",
+    "description": "Pravidelná modlitba nad Písmem pokračující společnou snídaní.",
+    "links": [],
+    "title_url": ""
+  },
+  {
+    "id": "0096dd97-71ad-4551-ba38-081e7e732af8",
+    "section": "V týdnu",
+    "style": "regular",
+    "hand": false,
+    "ticket_color": "#a76a65",
+    "title": "Křížová cesta na Petříně",
+    "date": "20.3.",
+    "weekday": "Pátek",
+    "iso_date": "2026-03-20",
+    "time": "6:20",
+    "place": "Pohořelec",
+    "description": "Tradiční křížovou cestu v postní době. Sraz každý pátek v 6.20 na zastávce Pohořelec.",
+    "links": [],
+    "title_url": ""
+  },
+  {
+    "id": "9d3fd007-4f52-44b9-9bb6-62cdcdc0e992",
+    "section": "V týdnu",
+    "style": "regular",
+    "hand": false,
+    "ticket_color": "#a76a65",
+    "title": "Chodíme s jezuity",
+    "date": "21.3.",
+    "weekday": "Sobota",
+    "iso_date": "2026-03-21",
+    "time": "",
+    "place": "",
+    "description": "",
+    "links": [],
+    "title_url": ""
+  }
+]
