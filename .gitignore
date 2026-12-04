@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# VKH Hub
+.sesskey
+data/calendar_cache.ics
+data/.*.tmp
